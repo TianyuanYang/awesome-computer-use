@@ -51,7 +51,6 @@ Agents that primarily use structured text representations — DOM, accessibility
 | Paper | Venue / Date | Key Contribution |
 |-------|-------------|--------------------|
 | [Read More, Think More: Revisiting Observation Reduction for Web Agents](https://arxiv.org/abs/2604.01535) | Apr 2026 | Shows optimal representation depends on model capability — AXTree for smaller models, detailed HTML for stronger ones |
-| [GUIDE: Interpretable GUI Agent Evaluation via Hierarchical Diagnosis](https://arxiv.org/abs/2604.04399) | Apr 2026 | Decomposes GUI agent trajectories into subtasks using AXTree cues for interpretable diagnosis |
 | [WebWorld: A Large-Scale World Model for Web Agent Training](https://arxiv.org/abs/2602.14721) | Feb 2026 | World model for DOM-based web environments enabling scalable agent training |
 | [ColorBrowserAgent: An Intelligent GUI Agent for Complex Long-Horizon Web Automation](https://arxiv.org/abs/2601.07262) | Jan 2026 | Integrates human-centered guidance with AXTree-referenced visual grounding for complex web tasks |
 | [Reinforcement Learning for Long-Horizon Interactive LLM Agents](https://arxiv.org/abs/2502.01600) | Feb 2025 | 32B agent outperforms OpenAI o1 by 9pp on AppWorld |
@@ -105,6 +104,7 @@ Agents that combine text-based (DOM, AXTree) and vision-based (screenshots, visu
 
 | Benchmark | Venue / Date | Scope | Key Metrics |
 |-----------|-------------|-------|-------------|
+| [GUIDE: Interpretable GUI Agent Evaluation via Hierarchical Diagnosis](https://arxiv.org/abs/2604.04399) | Apr 2026 | Decomposes trajectories into subtask segments for structured error diagnosis and corrective recommendations | Interpretable evaluation |
 | [OS-Themis: A Scalable Critic Framework for Generalist GUI Rewards](https://arxiv.org/abs/2603.19191) | Mar 2026 | GUI reward models — trajectory verification via visual + textual milestones | RL training standard |
 | [Vision2Web: A Hierarchical Benchmark for Visual Website Development](https://arxiv.org/abs/2603.26648) | Mar 2026 | Full-lifecycle website development from visual design to implementation | Hybrid VLM+agent verification |
 | [GAL: GUI Agent Autonomy Levels](https://arxiv.org/abs/2602.11514) | Feb 2026 | Six-level framework quantifying GUI agent autonomy | Capability & risk grading |
@@ -266,8 +266,4 @@ Contributions are welcome and encouraged! To contribute:
 
 ---
 
-<p align="center">
-  <em>Maintained by <a href="https://github.com/TianyuanYang">@TianyuanYang</a> — Last updated: April 2026</em>
-  <br>
-  <em>Curated with the assistance of <a href="https://www.accio.com/work">Accio Work</a></em>
-</p>
+<p
