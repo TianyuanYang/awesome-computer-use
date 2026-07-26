@@ -104,6 +104,7 @@ Agents that combine text-based (DOM, AXTree) and vision-based (screenshots, visu
 
 | Benchmark | Venue / Date | Scope | Key Metrics |
 |-----------|-------------|-------|-------------|
+| [ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523) | Apr 2026 | Real-site browser workflows with network-aware scoring and five-layer execution traces. [Code](https://github.com/reacher-z/ClawBench) | Task completion / request interception |
 | [GUIDE: Interpretable GUI Agent Evaluation via Hierarchical Diagnosis](https://arxiv.org/abs/2604.04399) | Apr 2026 | Decomposes trajectories into subtask segments for structured error diagnosis and corrective recommendations | Interpretable evaluation |
 | [OS-Themis: A Scalable Critic Framework for Generalist GUI Rewards](https://arxiv.org/abs/2603.19191) | Mar 2026 | GUI reward models — trajectory verification via visual + textual milestones | RL training standard |
 | [Vision2Web: A Hierarchical Benchmark for Visual Website Development](https://arxiv.org/abs/2603.26648) | Mar 2026 | Full-lifecycle website development from visual design to implementation | Hybrid VLM+agent verification |
