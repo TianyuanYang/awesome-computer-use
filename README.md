@@ -105,6 +105,7 @@ Agents that combine text-based (DOM, AXTree) and vision-based (screenshots, visu
 | Benchmark | Venue / Date | Scope | Key Metrics |
 |-----------|-------------|-------|-------------|
 | [GUIDE: Interpretable GUI Agent Evaluation via Hierarchical Diagnosis](https://arxiv.org/abs/2604.04399) | Apr 2026 | Decomposes trajectories into subtask segments for structured error diagnosis and corrective recommendations | Interpretable evaluation |
+| [ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523) | Apr 2026 | Live-website agent benchmark — 153 everyday tasks (purchases, bookings, job applications, email) across 144 real production websites in 15 categories; safe end-to-end runs via a Chrome-extension + CDP layer that blocks only the final write request. [Code](https://github.com/TIGER-AI-Lab/ClawBench) · [Site](https://claw-bench.com/) | Live-site task success (best: Claude Sonnet 4.6, 33.3%) |
 | [OS-Themis: A Scalable Critic Framework for Generalist GUI Rewards](https://arxiv.org/abs/2603.19191) | Mar 2026 | GUI reward models — trajectory verification via visual + textual milestones | RL training standard |
 | [Vision2Web: A Hierarchical Benchmark for Visual Website Development](https://arxiv.org/abs/2603.26648) | Mar 2026 | Full-lifecycle website development from visual design to implementation | Hybrid VLM+agent verification |
 | [GAL: GUI Agent Autonomy Levels](https://arxiv.org/abs/2602.11514) | Feb 2026 | Six-level framework quantifying GUI agent autonomy | Capability & risk grading |
