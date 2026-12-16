@@ -128,6 +128,7 @@ End-to-end agent systems for computer use.
 
 | Project | Stars | Description |
 |---------|-------|-------------|
+| [Orkas](https://github.com/Orkas-AI/Orkas) | ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas) | MIT-licensed desktop AI workspace with a task-scoped browser that agents can use to read pages, fill forms, and perform web tasks with user handoff |
 | [UI-TARS Desktop](https://github.com/bytedance/ui-tars-desktop) | ![Stars](https://img.shields.io/github/stars/bytedance/ui-tars-desktop) | ByteDance's multimodal desktop agent — cross-platform OS control with browser + terminal |
 | [UFO](https://github.com/microsoft/UFO) | ![Stars](https://img.shields.io/github/stars/microsoft/UFO) | Microsoft's UI-focused agent for Windows OS |
 | [Browser Use](https://github.com/browser-use/browser-use) | ![Stars](https://img.shields.io/github/stars/browser-use/browser-use) | Leading open-source browser agent — 89.1% on WebVoyager |
