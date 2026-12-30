@@ -62,6 +62,7 @@ Agents that primarily use visual perception — screenshots, screen recordings, 
 
 | Paper | Venue / Date | Key Contribution |
 |-------|-------------|--------------------|
+| [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) | Dec 2026 | Remembers a transient alert and clicks the matching report after a job list is reordered. Tests opposite alert orders with identical final screens. [Code](https://huggingface.co/sungguk/TickCUA-0.2M) · [Demo](https://sunggukcha.github.io/tickcua/) |
 | [CUA-Suite: Massive Human-annotated Video Demonstrations for Computer-Use Agents](https://arxiv.org/abs/2603.24440) | Mar 2026 | Largest open video corpus for CUAs — UI-Vision benchmark + UI-Traj training data + GroundUI model. [Website](https://cua-suite.github.io/) |
 | [GroundCUA: Grounding Computer Use Agents on Human Demonstrations](https://arxiv.org/abs/2511.07332) | Nov 2025 | First large-scale human-demonstrated desktop grounding dataset (56K screenshots, 3.56M UI elements). [Website](https://groundcua.github.io/) |
 | [Towards GUI Agents: Vision-Language Diffusion Models for GUI Grounding](https://arxiv.org/abs/2603.26211) | CVPR 2026 | Adapts discrete diffusion models (LLaDA-V) for GUI element grounding and bounding-box prediction |
